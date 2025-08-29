@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>My Blog • Home</title>
+<link rel="stylesheet" href="styles.css"/><link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+</head>
+<body>
+<div id="preloader"><div class="preloader-text">My Blog</div></div>
+
+<header class="container header" id="header" style="opacity:0;transform:translateY(-8px)">
+  <div style="display:flex;gap:1rem;align-items:center"><div class="logo" id="logo">My Blog</div>
+    <nav class="nav"><a href="index.html">Home</a><a href="blog.html">Blog</a><a href="categories.html">Categories</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  </div>
+  <div style="display:flex;gap:0.6rem;align-items:center">
+    <button class="btn" id="createBtn">+ Create</button>
+    <button class="btn" id="themeToggle">🌙</button>
+  </div>
+</header>
+
+<main class="container" id="main" style="opacity:0;transform:translateY(8px)">
+  <section class="hero" data-aos="fade-up">
+    <div>
+      <div class="kicker">Welcome</div>
+      <h1 style="margin:0;font-size:2.2rem">Write. Share. Inspire.</h1>
+      <p style="margin-top:0.8rem;color:var(--muted)">A beautiful multi-page animated blog template — create posts, filter, search, like, and comment.</p>
+      <div class="search">
+        <input id="searchInput" class="input" placeholder="Search posts..." />
+        <button class="btn" id="searchBtn">Search</button>
+      </div>
+      <div style="margin-top:1rem" id="recentTags"></div>
+    </div>
+    <aside class="card hero-card" data-aos="fade-left">
+      <h3 style="margin:0 0 8px 0">Newsletter</h3>
+      <p style="margin:0;color:var(--muted)">Join the newsletter to get latest posts.</p>
+      <div style="margin-top:10px;display:flex;gap:8px">
+        <input id="newsletterEmail" class="input" placeholder="you@example.com" />
+        <button class="btn" id="subscribeBtn">Subscribe</button>
+      </div>
+    </aside>
+  </section>
+
+  <section style="margin-top:1.6rem">
+    <h2 class="kicker">Latest Posts</h2>
+    <div id="postsGrid" class="grid"></div>
+  </section>
+
+  <div class="footer">© <span id="yr"></span> My Blog • Built with GSAP & AOS</div>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="script.js"></script>
+<script>AOS.init({duration:800,once:true});document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>

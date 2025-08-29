@@ -1,0 +1,1 @@
+Multi-page animated blog template. Unzip and open index.html. Create posts stored in your browser.

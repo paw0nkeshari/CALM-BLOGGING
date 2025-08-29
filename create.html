@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Create Post</title>
+<link rel="stylesheet" href="styles.css"/></head><body>
+<header class="container header"><div style="display:flex;gap:1rem;align-items:center"><div class="logo" onclick="location.href='index.html'">My Blog</div>
+<nav class="nav"><a href="index.html">Home</a><a href="blog.html">Blog</a><a href="categories.html">Categories</a><a href="about.html">About</a></nav></div>
+<div style="display:flex;gap:0.6rem"><button class="btn" onclick="location.href='index.html'">⬅ Cancel</button><button class="btn" id="themeToggleC">🌙</button></div></header>
+
+<main class="container" style="max-width:800px">
+  <h1>Create a New Post</h1>
+  <form id="createForm" style="display:flex;flex-direction:column;gap:0.6rem;margin-top:0.8rem">
+    <input id="title" class="input" placeholder="Title" required />
+    <input id="cover" class="input" placeholder="Cover image URL (optional)" />
+    <input id="category" class="input" placeholder="Category (e.g., Tech, Finance)" />
+    <input id="tags" class="input" placeholder="Tags (comma separated)" />
+    <textarea id="content" class="input" rows="10" placeholder="Your content..." required></textarea>
+    <div style="display:flex;gap:0.6rem;align-items:center"><button class="btn" type="submit">Publish</button><div style="color:var(--muted)">Saved locally in your browser.</div></div>
+  </form>
+</main>
+<script src="script.js"></script></body></html>

@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Post</title>
+<link rel="stylesheet" href="styles.css"/></head><body>
+<header class="container header"><div style="display:flex;gap:1rem;align-items:center"><div class="logo" onclick="location.href='index.html'">My Blog</div>
+<nav class="nav"><a href="index.html">Home</a><a href="blog.html">Blog</a><a href="categories.html">Categories</a><a href="about.html">About</a></nav></div>
+<div style="display:flex;gap:0.6rem"><button class="btn" onclick="location.href='index.html'">⬅ Back</button><button class="btn" id="themeToggleP">🌙</button></div></header>
+
+<main class="container" style="max-width:760px;margin-top:1rem">
+  <article id="postArticle" class="card" style="opacity:0;transform:translateY(8px)"></article>
+  <section style="margin-top:1rem" id="commentsSection" class="card">
+    <h3>Comments</h3>
+    <div id="commentsList" style="margin-top:8px"></div>
+    <form id="commentForm" style="margin-top:8px;display:flex;flex-direction:column;gap:6px">
+      <input id="cname" class="input" placeholder="Your name" required />
+      <textarea id="ccontent" class="input" rows="3" placeholder="Write a comment" required></textarea>
+      <button class="btn" type="submit">Post Comment</button>
+    </form>
+  </section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="script.js"></script>
+</body></html>
